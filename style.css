@@ -1,0 +1,124 @@
+.logo {}
+
+.logo img {
+    width: 164px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    font-family: "Segoe UI";
+}
+
+.right ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 34px;
+}
+
+.right ul li {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    cursor: pointer;
+}
+
+.right ul li span {
+    padding: 0 5px;
+}
+
+.First {
+    margin: 80px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-family: sans-serif;
+}
+
+.First span {
+    font-size: 40px;
+}
+
+.First img {
+    width: 70px;
+    margin: 0px 20px;
+}
+
+.First p {
+    font-size: 20px;
+    width: 50vw;
+    text-align: center;
+}
+
+.btn {
+    background: #00b6d1;
+    padding: 14px 16px;
+    color: white;
+    border: transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    margin: 12px 0;
+    justify-content: center;
+}
+
+.second {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin: 30px;
+
+}
+
+.green {
+    background: #5cb85c;
+}
+
+.item {
+    padding: 24px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.item-lang {
+    text-align: center;
+    font-weight: 700;
+    padding-bottom: 32px;
+}
+
+.item- p {
+    font-size: 100px;
+}
+
+.download {
+    display: flex;
+    gap: 10px;
+    font-family: sans-serif;
+    align-items: center;
+}
+
+.download img {
+    padding: 0 8px;
+}
+
+@media screen and (max-width:1120px) {
+    .grid{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
